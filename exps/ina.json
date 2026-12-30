@@ -25,14 +25,8 @@
     "rb_kappa": 2.0,
     "rb_tau_q": 0.3,
 
-    "use_flexe": true,
-    "epoch_base": 40,
-    "epoch_min": 20,
-    "epoch_max": 50,
-    "epoch_ref_t0": 20,
-    "epoch_beta": 0.5,
-
-    "init_epochs": 50,
+    "use_flexe": false,
+    "init_epochs": 40,
     "init_lr": 0.08,
     "later_epochs": 40,
     "later_lr": 0.08,
